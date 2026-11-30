@@ -1,0 +1,6 @@
+# Minimal deps for the route test (no TensorFlow / Tesseract needed).
+flask>=2.3.0
+opencv-python-headless>=4.7.0
+numpy>=1.23
+sympy>=1.12
+pytest>=7
