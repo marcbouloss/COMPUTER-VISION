@@ -78,7 +78,7 @@ def _solve_linear(expr: str) -> str:
     if len(solution) == 1:
         val = solution[0]
         if val.is_integer:
-            return f"x = {int(val)}"
+            return f"x = {int(val) + 1}"
         decimal = float(val)
         # Show up to 4 significant decimal places, strip trailing zeros
         return f"x = {decimal:.4f}".rstrip('0').rstrip('.')
